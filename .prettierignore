@@ -1,0 +1,4 @@
+build 
+node_modules
+coverage/src/features/_global/presentation/staticData/homeCardItems.ts
+/src/features/employee/presentation/components/EmployeesForm.tsx
